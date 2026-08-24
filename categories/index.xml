@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>Categories on wbx的个人博客</title>
+        <link>https://example.com/categories/</link>
+        <description>Recent content in Categories on wbx的个人博客</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>zh-cn</language>
+        <copyright>wbx</copyright>
+        <lastBuildDate>Sat, 24 Jan 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://example.com/categories/index.xml" rel="self" type="application/rss+xml" /><item>
+            <title>泾渭河</title>
+            <link>https://example.com/categories/%E6%B3%BE%E6%B8%AD%E6%B2%B3/</link>
+            <pubDate>Sat, 24 Jan 2026 00:00:00 +0000</pubDate>
+            <guid>https://example.com/categories/%E6%B3%BE%E6%B8%AD%E6%B2%B3/</guid>
+            <description>&lt;img src=&#34;https://example.com/categories/%E6%B3%BE%E6%B8%AD%E6%B2%B3/hutomo-abrianto-l2jk-uxb1BY-unsplash.jpg&#34; alt=&#34;Featured image of post 泾渭河&#34; /&gt;</description>
+        </item><item>
+            <title>技术</title>
+            <link>https://example.com/categories/text/</link>
+            <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+            <guid>https://example.com/categories/text/</guid>
+            <description></description>
+        </item><item>
+            <title>文档</title>
+            <link>https://example.com/categories/documentation/</link>
+            <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+            <guid>https://example.com/categories/documentation/</guid>
+            <description>&lt;img src=&#34;https://example.com/categories/documentation/hutomo-abrianto-l2jk-uxb1BY-unsplash.jpg&#34; alt=&#34;Featured image of post 文档&#34; /&gt;</description>
+        </item></channel>
+</rss>
