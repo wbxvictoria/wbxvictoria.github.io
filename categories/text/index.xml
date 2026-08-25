@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
         <title>技术 on wbx的个人博客</title>
-        <link>https://example.com/categories/text/</link>
+        <link>https://wbxvictoria.github.io/categories/text/</link>
         <description>Recent content in 技术 on wbx的个人博客</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>zh-cn</language>
-        <copyright>wbx</copyright><atom:link href="https://example.com/categories/text/index.xml" rel="self" type="application/rss+xml" /></channel>
+        <copyright>wbx</copyright><atom:link href="https://wbxvictoria.github.io/categories/text/index.xml" rel="self" type="application/rss+xml" /></channel>
 </rss>
